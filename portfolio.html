@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+            color:#333;
+        }
+
+        /* ---------- NAVBAR ---------- */
+        header{
+            background:white;
+            padding:15px 40px;
+            box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:700;
+            color:#007bff;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#007bff;
+        }
+
+        .search-field{
+            display:flex;
+            gap:10px;
+        }
+
+        .search-field input{
+            padding:8px 12px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        .search-field button{
+            padding:8px 15px;
+            background:#007bff;
+            color:#fff;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .search-field button:hover{
+            background:#0056d2;
+        }
+
+        /* ---------- HERO SECTION ---------- */
+        .hero-section{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:60px 10%;
+            flex-wrap:wrap;
+        }
+
+        .hero-left-section{
+            flex:1;
+            min-width:300px;
+        }
+
+        .hero-left-section h2{
+            font-size:40px;
+            margin-bottom:10px;
+            color:#007bff;
+        }
+
+        .hero-left-section span{
+            font-size:32px;
+            font-weight:600;
+            color:#ff5722;
+        }
+
+        .hero-left-section p{
+            font-size:18px;
+            line-height:1.6;
+            margin-top:20px;
+        }
+
+        .hero-right-section{
+            flex:1;
+            text-align:center;
+            min-width:300px;
+        }
+
+        .hero-right-section img{
+            width:260px;
+            height:auto;
+            border-radius:20px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+            margin-bottom:20px;
+        }
+
+        .hero-right-section-btn{
+            padding:12px 25px;
+            font-size:18px;
+            border:none;
+            border-radius:30px;
+            background:#ff5722;
+            color:#fff;
+            cursor:pointer;
+            transition:0.3s;
+            box-shadow:0px 5px 12px rgba(255,87,34,0.3);
+        }
+
+        .hero-right-section-btn:hover{
+            background:#e64a19;
+            transform:scale(1.05);
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer{
+            margin-top:50px;
+            background:#222;
+            color:#fff;
+            text-align:center;
+            padding:20px 0;
+        }
+
+        footer ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            margin-top:15px;
+        }
+
+        footer ul li a{
+            color:white;
+            font-size:22px;
+            transition:0.3s;
+        }
+
+        footer ul li a:hover{
+            color:#007bff;
+        }
+
+        /* ---------- RESPONSIVE DESIGN ---------- */
+        @media (max-width:900px){
+            nav ul{
+                display:none;
+            }
+        }
+
+        @media (max-width:768px){
+            .hero-section{
+                text-align:center;
+            }
+            .hero-left-section h2{
+                font-size:32px;
+            }
+            .hero-left-section span{
+                font-size:26px;
+            }
+        }
+
+        @media(max-width:500px){
+            .search-field{
+                display:none;
+            }
+            .hero-right-section img{
+                width:200px;
+            }
+            .hero-right-section-btn{
+                width:80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <div class="logo">LOGO</div>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="search-field">
+                <input type="text" placeholder="Search">
+                <button>Search</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-left-section">
+            <h2>Hello, I am a</h2>
+            <span>Web Developer</span>
+            <p>
+                I am an aspiring <span style="color:#007bff">Full Stack JavaScript Developer</span>,
+                currently working as <span style="color:#ff5722">a Freelancer</span> for
+                <span style="color:#007bff">National and International Clients.</span>
+            </p>
+        </div>
+
+        <div class="hero-right-section">
+            <img src="brand.jpg" alt="Brand">
+            <button class="hero-right-section-btn">Chat with Us</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright © 2022 LOGO. All rights reserved.</p>
+        <ul>
+            <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Des selector */
+main p {
+    color: red;
+}
+
+/* Child Sel */
+h1 > p {
+    color: blue;
+}
+
+/* Adjacent Sibling
+section + p {
+    color: yellow;
+} */
+
+/* General Sibling */
+section ~ p {
+    color: yellow;
+}
+
+/* Attribute selectors */
+[target="_blank"] {
+    color: pink;
+    text-decoration: none;
+}
+
+[alt~="PW"] {
+    background-color: black;
+}

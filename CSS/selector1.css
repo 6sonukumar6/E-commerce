@@ -1,0 +1,29 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding : 0;
+}
+/* Element selector */
+h1 {
+    color : #808081;
+}
+
+/* Class selector */
+.pra {
+    color: #d0ae26;
+}
+
+.hello {
+    font-size: 60px;
+}
+
+/* ID selector */
+#id1 {
+    color: whitesmoke;
+    background-color: black;
+}
+
+/*Selector list */
+.class1 , .CLASS7 , .CLASS10{
+    
+}

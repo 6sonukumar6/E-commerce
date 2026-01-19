@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form method="get" target="_blank" action="/signup">
+        <!-- fieldsett gives border for form and-->
+        <fieldset>
+        <legend>User details !!</legend>
+
+        <!-- label highlights on clicking corresponding text-->
+        <label for="name">Enter your name:</label>
+        <!--value gives default value | readonly can't edit default value | disablied not highlight and selet-->
+        <input type="text" id="name" name="username" value="john" readonly disabled>
+        <!-- first input autofocus focus in case of multiple autofocus -->
+        <br> 
+        <!-- server gives output against name  -->
+        <label for="address">Please enter your address :</label>   
+        <textarea rows="10" cols="30" id="address" name="useraddress" placeholder="abc" autofocus></textarea>
+        <br> 
+        <label for="DOB">DOB :</label>   
+        <input type="date" id="DOB">
+        <br>
+        <label for="password">Enter your password: </label>
+        <!-- autofocus with placeholder focuses auto on refresh page -->
+        <input type="password" id="password" name="userpassword" placeholder="abc" autofocus>
+        <br>
+        <!-- radio allow to choose only one in same name value -->
+         <!-- value of label give value in server not give on -->
+        select gender: <br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <br>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <br>
+        <!-- select is used to select multiple -->
+        select favourite movies: <br>
+        <label for="avengers">Avengers</label>
+        <input type="checkbox" name="avengers" id="avengers">
+        <br>
+        <label for="thor">Thor</label>
+        <input type="checkbox" name="thor" id="thor">
+        <br>
+        <label for="ironman">Ironman</label>
+        <input type="checkbox" name="ironman" id="ironman">
+        <br>
+        <input type="number" min="3" max="10">
+        <br>
+        <input type="submit" value="submit form">
+        </fieldset>
+    </form>
+</body>
+</html>

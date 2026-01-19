@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Class</title>
+    <style>
+        .hover:hover {
+            background-color: black;
+            color: white;
+        }
+        input:focus {
+            color: red;
+            background-color: black;
+            font-size: 25px;
+        }
+        a:hover {
+            color: pink;
+        }
+        a:active {
+            color: yellow;
+        }
+         /* visited disable focus and hover
+
+        a:visited {
+            color: black;
+        }  
+
+        a:first-child {
+        background-color: yellow; } */
+        
+        a:nth-child(2n+1) {
+            background-color: yellow;
+        }
+       
+    </style>
+</head>
+<body>
+    <!-- Pseudo Classs -->
+    <!-- hover used on link and button -->
+        <p class="hover">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus, nesciunt.
+        </p>
+        <!-- focus used on input -->
+        <input type="text">
+        <hr>
+        <nav>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.google.com/">Google</a>
+            <a href="https://www.google.com/">Google</a>
+        </nav>
+        
+</body>
+</html>
